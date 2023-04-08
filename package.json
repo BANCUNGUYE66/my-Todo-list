@@ -5,8 +5,8 @@
   "private": true,
   "scripts": {
     "watch": "webpack --watch",
-    "start": "webpack serve --open",
-    "build": "webpack",
+    "start": "node init && webpack serve --open",
+    "build": "node init && webpack",
     "test": "jest --coverage"
   },
   "jest": {
